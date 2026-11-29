@@ -1,2 +1,91 @@
 ﻿날짜,탭,대상,구분,내용
 2026-11-29,앤트로픽 공식,ai-skills-collection 초기 등록 12건,신규,웹 조사로 확인한 앤트로픽 공식 저장소를 처음 등록함
+2026-11-29,앤트로픽 공식,courses,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-quickstarts,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-for-legal,신규,후보로 등록
+2026-11-29,앤트로픽 공식,defending-code-reference-harness,신규,후보로 등록
+2026-11-29,앤트로픽 공식,sandbox-runtime,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-code-security-review,신규,후보로 등록
+2026-11-29,앤트로픽 공식,original_performance_takehome,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-sdk-python,신규,후보로 등록
+2026-11-29,앤트로픽 공식,commerce-agents,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claudes-c-compiler,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-agent-sdk-demos,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-desktop-buddy,신규,후보로 등록
+2026-11-29,앤트로픽 공식,cwc-workshops,신규,후보로 등록
+2026-11-29,앤트로픽 공식,jacobian-lens,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-sdk-typescript,신규,후보로 등록
+2026-11-29,앤트로픽 공식,oss-scanner,신규,후보로 등록
+2026-11-29,앤트로픽 공식,hh-rlhf,신규,후보로 등록
+2026-11-29,앤트로픽 공식,launch-your-agent,신규,후보로 등록
+2026-11-29,앤트로픽 공식,fermats-last-theorem,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-sdk-go,신규,후보로 등록
+2026-11-29,앤트로픽 공식,formal-math,신규,후보로 등록
+2026-11-29,앤트로픽 공식,FlashProve,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-code-playground,신규,후보로 등록
+2026-11-29,앤트로픽 공식,buffa,신규,후보로 등록
+2026-11-29,앤트로픽 공식,code-migration-kit-with-claude-code,신규,후보로 등록
+2026-11-29,앤트로픽 공식,cwc-long-running-agents,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-cli,신규,후보로 등록
+2026-11-29,앤트로픽 공식,html-effectiveness,신규,후보로 등록
+2026-11-29,앤트로픽 공식,life-sciences,신규,후보로 등록
+2026-11-29,앤트로픽 공식,k12-teacher-skills,신규,후보로 등록
+2026-11-29,앤트로픽 공식,single-agent-loop-kit,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-ai-mcp,신규,후보로 등록
+2026-11-29,앤트로픽 공식,healthcare,신규,후보로 등록
+2026-11-29,앤트로픽 공식,evals,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-tools,신규,후보로 등록
+2026-11-29,앤트로픽 공식,uplifting-biomolecular-modeling,신규,후보로 등록
+2026-11-29,앤트로픽 공식,claude-code-monitoring-guide,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-sdk-java,신규,후보로 등록
+2026-11-29,앤트로픽 공식,anthropic-sdk-ruby,신규,후보로 등록
+2026-11-29,앤트로픽 공식,ClaudeForFoundationModels,신규,후보로 등록
+2026-11-29,오픈AI 공식,codex,신규,후보로 등록
+2026-11-29,오픈AI 공식,whisper,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-cookbook,신규,후보로 등록
+2026-11-29,오픈AI 공식,gym,신규,후보로 등록
+2026-11-29,오픈AI 공식,codex-plugin-cc,신규,후보로 등록
+2026-11-29,오픈AI 공식,CLIP,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-python,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-agents-python,신규,후보로 등록
+2026-11-29,오픈AI 공식,skills,신규,후보로 등록
+2026-11-29,오픈AI 공식,symphony,신규,후보로 등록
+2026-11-29,오픈AI 공식,gpt-2,신규,후보로 등록
+2026-11-29,오픈AI 공식,swarm,신규,후보로 등록
+2026-11-29,오픈AI 공식,chatgpt-retrieval-plugin,신규,후보로 등록
+2026-11-29,오픈AI 공식,gpt-oss,신규,후보로 등록
+2026-11-29,오픈AI 공식,evals,신규,후보로 등록
+2026-11-29,오픈AI 공식,tiktoken,신규,후보로 등록
+2026-11-29,오픈AI 공식,math,신규,후보로 등록
+2026-11-29,오픈AI 공식,baselines,신규,후보로 등록
+2026-11-29,오픈AI 공식,gpt-3,신규,후보로 등록
+2026-11-29,오픈AI 공식,codex-security,신규,후보로 등록
+2026-11-29,오픈AI 공식,shap-e,신규,후보로 등록
+2026-11-29,오픈AI 공식,spinningup,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-node,신규,후보로 등록
+2026-11-29,오픈AI 공식,DALL-E,신규,후보로 등록
+2026-11-29,오픈AI 공식,plugins,신규,후보로 등록
+2026-11-29,오픈AI 공식,tart,신규,후보로 등록
+2026-11-29,오픈AI 공식,jukebox,신규,후보로 등록
+2026-11-29,오픈AI 공식,universe,신규,후보로 등록
+2026-11-29,오픈AI 공식,guided-diffusion,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-realtime-agents,신규,후보로 등록
+2026-11-29,오픈AI 공식,point-e,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-cs-agents-demo,신규,후보로 등록
+2026-11-29,오픈AI 공식,consistency_models,신규,후보로 등록
+2026-11-29,오픈AI 공식,parameter-golf,신규,후보로 등록
+2026-11-29,오픈AI 공식,simple-evals,신규,후보로 등록
+2026-11-29,오픈AI 공식,harmony,신규,후보로 등록
+2026-11-29,오픈AI 공식,grok,신규,후보로 등록
+2026-11-29,오픈AI 공식,plugins-quickstart,신규,후보로 등록
+2026-11-29,오픈AI 공식,transformer-debugger,신규,후보로 등록
+2026-11-29,오픈AI 공식,openai-agents-js,신규,후보로 등록
+2026-11-29,깃허브 (그 외),claude-skills,신규,후보로 등록
+2026-11-29,깃허브 (그 외),superpowers,신규,후보로 등록
+2026-11-29,깃허브 (그 외),ios-simulator-skill,신규,후보로 등록
+2026-11-29,깃허브 (그 외),lean-ctx,신규,후보로 등록
+2026-11-29,깃허브 (그 외),playwright-skill,신규,후보로 등록
+2026-11-29,깃허브 (그 외),context-engineering-kit,신규,후보로 등록
+2026-11-29,깃허브 (그 외),Skill_Seekers,신규,후보로 등록
+2026-11-29,깃허브 (그 외),claude-skills,신규,후보로 등록
+2026-11-29,깃허브 (그 외),claude-skills-marketplace,신규,후보로 등록

@@ -1,0 +1,138 @@
+{
+ "https://github.com/1nickpappas/move-code-quality-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/alirezarezvani/claude-skills": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/anandpareek-hub/pixelbin-claude-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/anjos2/recursive-research": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/bluzername/claude-code-terminal-title": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/buildshipgrowrepeat/nextjs-sanity-blog-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/chrisvoncsefalvay/claude-d3js-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/conorluddy/ios-simulator-skill": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/emaynard/claude-family-history-research-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/emory/asd-audhd-pai-skills": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/haunchen/n8n-skills": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/jthack/ffuf_claude_skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/lackeyjb/playwright-skill": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/lewisliu007/full-page-screenshot": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/mhattingpete/claude-skills-marketplace": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/michalparkola/tapestry-skills-for-claude-code": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/neolabhq/context-engineering-kit": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/obra/superpowers": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/omkamal/pypict-claude-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/openweb-org/openweb": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/pleaseprompto/notebooklm-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/rampstackco/claude-skills": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/rockscy/solo-skills": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/sanjay3290/ai-skills": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/santiago-vargas-de-kruijf/claude-overkill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/sboghossian/master-claude-for-legal": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/smerchek/claude-epub-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/uxkero/anydesign": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/wholiver/swiftui-design-skill": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/ykdojo/claude-code-tips": {
+  "date": "2026-11-29",
+  "pass": false
+ },
+ "https://github.com/yusufkaraaslan/skill_seekers": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/yvgude/lean-ctx": {
+  "date": "2026-11-29",
+  "pass": true
+ },
+ "https://github.com/zxkane/aws-skills": {
+  "date": "2026-11-29",
+  "pass": false
+ }
+}
