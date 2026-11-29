@@ -1,0 +1,34 @@
+{
+  "_설명": "순찰 대상과 거르는 기준. 바꾸려면 이 파일을 고친다.",
+  "criteria": {
+    "max_age_days": 180,
+    "min_stars": 500,
+    "require_license": true
+  },
+  "official": [
+    {
+      "org": "anthropics",
+      "tab": "앤트로픽 공식",
+      "file": "anthropic-official.csv",
+      "max_new_per_run": 40
+    },
+    {
+      "org": "openai",
+      "tab": "오픈AI 공식",
+      "file": "openai-official.csv",
+      "max_new_per_run": 40
+    }
+  ],
+  "community": [
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "mode": "self"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "mode": "links",
+      "max_links_per_run": 60
+    }
+  ],
+  "recheck_rejected_after_days": 28
+}

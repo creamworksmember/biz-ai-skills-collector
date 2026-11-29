@@ -1,0 +1,13 @@
+﻿이름,종류,대상 도구,출처 URL,한 줄 설명,용도 분류,라이선스,최근 확인일,최근 변경,상태,내 메모
+skills,스킬,Claude Code,https://github.com/anthropics/skills,"문서 스킬 4종(docx, pdf, pptx, xlsx)과 창작·기술·업무용 예시 스킬 모음. 스킬 제작 템플릿 포함",문서 작업,Apache 2.0 (문서 스킬),2026-11-29,미확인,후보,
+claude-plugins-official,플러그인,Claude Code,https://github.com/anthropics/claude-plugins-official,Anthropic이 직접 관리하는 Claude Code 플러그인 모음. Claude Code 시작 시 자동 등록됨,플러그인 탐색,미확인,2026-11-29,미확인,후보,
+claude-plugins-community,플러그인,Claude Code,https://github.com/anthropics/claude-plugins-community,커뮤니티 플러그인 마켓플레이스. 별도로 추가해야 함,플러그인 탐색,미확인,2026-11-29,미확인,후보,
+knowledge-work-plugins,플러그인,Claude Code,https://github.com/anthropics/knowledge-work-plugins,"직군별 플러그인 11종(마케팅, 영업, 고객지원, 법무, 재무, 데이터 등). 마크다운과 JSON으로만 구성",마케팅·업무 직군,Apache 2.0,2026-11-29,미확인,후보,
+claude-code,코드·도구,Claude Code,https://github.com/anthropics/claude-code,터미널에서 쓰는 코딩 에이전트 본체. plugins 폴더에 예시용 데모 플러그인 포함,개발 자동화,미확인,2026-11-29,미확인,후보,
+claude-agent-sdk-python,코드·도구,Claude Code,https://github.com/anthropics/claude-agent-sdk-python,Claude Code의 기능을 파이썬 프로그램에서 쓰는 SDK,개발 자동화,미확인,2026-11-29,미확인,후보,
+claude-agent-sdk-typescript,코드·도구,Claude Code,https://github.com/anthropics/claude-agent-sdk-typescript,Claude Code의 기능을 타입스크립트 프로그램에서 쓰는 SDK. 이전 이름은 Claude Code SDK,개발 자동화,미확인,2026-11-29,미확인,후보,
+claude-code-action,코드·도구,Claude Code,https://github.com/anthropics/claude-code-action,GitHub 워크플로 안에서 Claude Code를 실행하는 GitHub Action. 이슈·PR 댓글에서 @claude로 호출,개발 자동화,미확인,2026-11-29,미확인,후보,
+claude-code-base-action,코드·도구,Claude Code,https://github.com/anthropics/claude-code-base-action,claude-code-action의 base-action 미러. 새로 쓸 때는 claude-code-action 사용 안내,개발 자동화,미확인,2026-11-29,미확인,보류,
+claude-cookbooks,학습자료,미확인,https://github.com/anthropics/claude-cookbooks,Claude 활용법을 보여주는 노트북 모음,학습,미확인,2026-11-29,미확인,후보,
+prompt-eng-interactive-tutorial,학습자료,미확인,https://github.com/anthropics/prompt-eng-interactive-tutorial,Anthropic의 대화형 프롬프트 엔지니어링 튜토리얼,학습,미확인,2026-11-29,미확인,후보,
+financial-services,기타,미확인,https://github.com/anthropics/financial-services,금융 관련 저장소. 페이지에 설명이 없어 내용 미확인,미확인,미확인,2026-11-29,미확인,후보,
