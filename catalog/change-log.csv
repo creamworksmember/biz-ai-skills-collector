@@ -124,3 +124,91 @@
 2026-11-29,오픈AI 공식,transformer-debugger,상태 변경,"후보→보류 (업무 관련성 낮음, 분류 검토)"
 2026-11-29,깃허브 (그 외),ios-simulator-skill,상태 변경,"후보→보류 (업무 관련성 낮음, 분류 검토)"
 2026-11-29,전체,분류 검토,수정,"용도 분류 채움 (공식 이름·설명 기준, 내용 미확인). 상태 보류는 연구·SDK·업무 무관 항목만"
+2026-11-30,앤트로픽 공식,claude-code,업데이트,최근 변경 2026-11-28 -> 2026-11-30
+2026-11-30,앤트로픽 공식,claude-plugins-official,업데이트,최근 변경 2026-11-28 -> 2026-11-29
+2026-11-30,앤트로픽 공식,anthropic-sdk-csharp,신규,후보로 등록
+2026-11-30,앤트로픽 공식,devcontainer-features,신규,후보로 등록
+2026-11-30,앤트로픽 공식,oncall-kit,신규,후보로 등록
+2026-11-30,앤트로픽 공식,ConstitutionalHarmlessnessPaper,신규,후보로 등록
+2026-11-30,앤트로픽 공식,PySvelte,신규,후보로 등록
+2026-11-30,앤트로픽 공식,anthropic-retrieval-demo,신규,후보로 등록
+2026-11-30,앤트로픽 공식,anthropic-sdk-php,신규,후보로 등록
+2026-11-30,앤트로픽 공식,claude-for-financial-advisors,신규,후보로 등록
+2026-11-30,앤트로픽 공식,toy-models-of-superposition,신규,후보로 등록
+2026-11-30,앤트로픽 공식,sleeper-agents-paper,신규,후보로 등록
+2026-11-30,앤트로픽 공식,claude-constitution,신규,후보로 등록
+2026-11-30,앤트로픽 공식,political-neutrality-eval,신규,후보로 등록
+2026-11-30,앤트로픽 공식,agent-sdk-workshop,신규,후보로 등록
+2026-11-30,앤트로픽 공식,mythos-5-incident-transcript,신규,후보로 등록
+2026-11-30,앤트로픽 공식,anthropic-tokenizer-typescript,신규,후보로 등록
+2026-11-30,앤트로픽 공식,attribution-graphs-frontend,신규,후보로 등록
+2026-11-30,앤트로픽 공식,cargo-nix-plugin,신규,후보로 등록
+2026-11-30,앤트로픽 공식,claude-tag-plugins,신규,후보로 등록
+2026-11-30,앤트로픽 공식,cryptography-research-demo,신규,후보로 등록
+2026-11-30,앤트로픽 공식,scone-bench,신규,후보로 등록
+2026-11-30,앤트로픽 공식,riv2025-long-horizon-coding-agent-demo,신규,후보로 등록
+2026-11-30,앤트로픽 공식,anthropic-bedrock-python,신규,후보로 등록
+2026-11-30,앤트로픽 공식,headvis,신규,후보로 등록
+2026-11-30,앤트로픽 공식,s5cmd,신규,후보로 등록
+2026-11-30,앤트로픽 공식,homebrew-tap,신규,후보로 등록
+2026-11-30,앤트로픽 공식,DecompositionFaithfulnessPaper,신규,후보로 등록
+2026-11-30,앤트로픽 공식,anthropic-bedrock-typescript,신규,후보로 등록
+2026-11-30,앤트로픽 공식,model-cards,신규,후보로 등록
+2026-11-30,앤트로픽 공식,sycophancy-to-subterfuge-paper,신규,후보로 등록
+2026-11-30,앤트로픽 공식,tailscale-hint-extension,신규,후보로 등록
+2026-11-30,앤트로픽 공식,redis-py,신규,후보로 등록
+2026-11-30,앤트로픽 공식,rogue-deploy-eval,신규,후보로 등록
+2026-11-30,앤트로픽 공식,blobfile,신규,후보로 등록
+2026-11-30,앤트로픽 공식,homebrew-claude,신규,후보로 등록
+2026-11-30,앤트로픽 공식,axt-verify,신규,후보로 등록
+2026-11-30,앤트로픽 공식,mockturtle,신규,후보로 등록
+2026-11-30,앤트로픽 공식,OpenROAD-flow-scripts,신규,후보로 등록
+2026-11-30,앤트로픽 공식,claude-tag-wif-gateway-sample,신규,후보로 등록
+2026-11-30,앤트로픽 공식,snix,신규,후보로 등록
+2026-11-30,앤트로픽 공식,amulet2,신규,후보로 등록
+2026-11-30,오픈AI 공식,codex,업데이트,최근 변경 2026-11-29 -> 2026-11-30
+2026-11-30,오픈AI 공식,openai-python,업데이트,최근 변경 2026-11-26 -> 2026-11-30
+2026-11-30,오픈AI 공식,openai-agents-python,업데이트,최근 변경 2026-11-29 -> 2026-11-30
+2026-11-30,오픈AI 공식,codex-security,업데이트,최근 변경 2026-11-28 -> 2026-11-30
+2026-11-30,오픈AI 공식,openai-node,업데이트,최근 변경 2026-11-26 -> 2026-11-30
+2026-11-30,오픈AI 공식,openai-agents-js,업데이트,최근 변경 2026-11-29 -> 2026-11-30
+2026-11-30,오픈AI 공식,improved-diffusion,신규,후보로 등록
+2026-11-30,오픈AI 공식,glide-text2im,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-realtime-console,신규,후보로 등록
+2026-11-30,오픈AI 공식,retro,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-go,신규,후보로 등록
+2026-11-30,오픈AI 공식,human-eval,신규,후보로 등록
+2026-11-30,오픈AI 공식,glow,신규,후보로 등록
+2026-11-30,오픈AI 공식,mujoco-py,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-fm,신규,후보로 등록
+2026-11-30,오픈AI 공식,privacy-filter,신규,후보로 등록
+2026-11-30,오픈AI 공식,multiagent-particle-envs,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-dotnet,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-quickstart-node,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-openapi,신규,후보로 등록
+2026-11-30,오픈AI 공식,weak-to-strong,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-apps-sdk-examples,신규,후보로 등록
+2026-11-30,오픈AI 공식,improved-gan,신규,후보로 등록
+2026-11-30,오픈AI 공식,finetune-transformer-lm,신규,후보로 등록
+2026-11-30,오픈AI 공식,consistencydecoder,신규,후보로 등록
+2026-11-30,오픈AI 공식,roboschool,신규,후보로 등록
+2026-11-30,오픈AI 공식,NavierStokesAndEuler,신규,후보로 등록
+2026-11-30,오픈AI 공식,prm800k,신규,후보로 등록
+2026-11-30,오픈AI 공식,image-gpt,신규,후보로 등록
+2026-11-30,오픈AI 공식,gpt-2-output-dataset,신규,후보로 등록
+2026-11-30,오픈AI 공식,maddpg,신규,후보로 등록
+2026-11-30,오픈AI 공식,chatkit-js,신규,후보로 등록
+2026-11-30,오픈AI 공식,pixel-cnn,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-assistants-quickstart,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-cua-sample-app,신규,후보로 등록
+2026-11-30,오픈AI 공식,gpt-5-coding-examples,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-quickstart-python,신규,후보로 등록
+2026-11-30,오픈AI 공식,multi-agent-emergence-environments,신규,후보로 등록
+2026-11-30,오픈AI 공식,gpt-discord-bot,신규,후보로 등록
+2026-11-30,오픈AI 공식,mle-bench,신규,후보로 등록
+2026-11-30,오픈AI 공식,Video-Pre-Training,신규,후보로 등록
+2026-11-30,오픈AI 공식,requests-for-research,신규,후보로 등록
+2026-11-30,오픈AI 공식,neural-mmo,신규,후보로 등록
+2026-11-30,오픈AI 공식,evolution-strategies-starter,신규,후보로 등록
+2026-11-30,오픈AI 공식,sparse_attention,신규,후보로 등록
+2026-11-30,오픈AI 공식,openai-realtime-embedded,신규,후보로 등록
