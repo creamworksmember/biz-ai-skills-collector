@@ -1,81 +1,121 @@
 ﻿이름,종류,대상 도구,출처 URL,한 줄 설명,용도 분류,라이선스,최근 확인일,최근 변경,상태,내 메모
-codex,코드·도구,미확인,https://github.com/openai/codex,Lightweight coding agent that runs in your terminal,개발 자동화,Apache-2.0,2026-11-30,2026-11-30,후보,
-whisper,코드·도구,미확인,https://github.com/openai/whisper,Robust Speech Recognition via Large-Scale Weak Supervision,음성 변환(개발 필요),MIT,2026-11-30,2026-08-31,후보,
-openai-cookbook,학습자료,미확인,https://github.com/openai/openai-cookbook,Examples and guides for using the OpenAI API,학습,MIT,2026-11-30,2026-11-25,후보,
-gym,코드·도구,미확인,https://github.com/openai/gym,A toolkit for developing and comparing reinforcement learning algorithms.,미확인,미확인,2026-11-30,2026-03-26,보류,보관됨(archived)
-codex-plugin-cc,플러그인,미확인,https://github.com/openai/codex-plugin-cc,Use Codex from Claude Code to review code or delegate tasks.,플러그인 탐색,Apache-2.0,2026-11-30,2026-07-08,후보,
-CLIP,코드·도구,미확인,https://github.com/openai/CLIP,"CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",연구·데이터,MIT,2026-11-30,2026-03-25,보류,
-openai-python,코드·도구,미확인,https://github.com/openai/openai-python,The official Python library for the OpenAI API,개발 라이브러리,Apache-2.0,2026-11-30,2026-11-30,보류,
-openai-agents-python,코드·도구,미확인,https://github.com/openai/openai-agents-python,"A lightweight, powerful framework for multi-agent workflows",개발 자동화,MIT,2026-11-30,2026-11-30,후보,
-skills,스킬,미확인,https://github.com/openai/skills,Skills Catalog for Codex,플러그인 탐색,미확인,2026-11-30,2026-10-28,후보,
-symphony,코드·도구,미확인,https://github.com/openai/symphony,"Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",개발 자동화,Apache-2.0,2026-11-30,2026-09-15,후보,
-gpt-2,코드·도구,미확인,https://github.com/openai/gpt-2,"Code for the paper ""Language Models are Unsupervised Multitask Learners""",미확인,미확인,2026-11-30,2024-08-14,보류,보관됨(archived)
-swarm,코드·도구,미확인,https://github.com/openai/swarm,"Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",연구·데이터,MIT,2026-11-30,2026-04-15,보류,
-chatgpt-retrieval-plugin,플러그인,미확인,https://github.com/openai/chatgpt-retrieval-plugin,The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language.,미확인,MIT,2026-11-30,2024-07-04,보류,보관됨(archived)
-gpt-oss,코드·도구,미확인,https://github.com/openai/gpt-oss,gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI,연구·데이터,Apache-2.0,2026-11-30,2026-10-29,보류,
-evals,코드·도구,미확인,https://github.com/openai/evals,"Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",연구·데이터,미확인,2026-11-30,2026-04-14,보류,
-tiktoken,코드·도구,미확인,https://github.com/openai/tiktoken,tiktoken is a fast BPE tokeniser for use with OpenAI's models.,개발 라이브러리,MIT,2026-11-30,2026-11-08,보류,
-math,코드·도구,미확인,https://github.com/openai/math,설명 없음,연구·데이터,Apache-2.0,2026-11-30,2026-11-25,보류,
-baselines,코드·도구,미확인,https://github.com/openai/baselines,OpenAI Baselines: high-quality implementations of reinforcement learning algorithms,연구·데이터,MIT,2026-11-30,2024-08-01,보류,
-gpt-3,코드·도구,미확인,https://github.com/openai/gpt-3,GPT-3: Language Models are Few-Shot Learners,미확인,미확인,2026-11-30,2020-09-18,보류,보관됨(archived)
-codex-security,코드·도구,미확인,https://github.com/openai/codex-security,"OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",개발 자동화,Apache-2.0,2026-11-30,2026-11-30,후보,
-shap-e,코드·도구,미확인,https://github.com/openai/shap-e,Generate 3D objects conditioned on text or images,연구·데이터,MIT,2026-11-30,2024-06-22,보류,
-spinningup,코드·도구,미확인,https://github.com/openai/spinningup,An educational resource to help anyone learn deep reinforcement learning.,연구·데이터,MIT,2026-11-30,2024-08-05,보류,
-openai-node,코드·도구,미확인,https://github.com/openai/openai-node,Official JavaScript / TypeScript library for the OpenAI API,개발 라이브러리,Apache-2.0,2026-11-30,2026-11-30,보류,
-DALL-E,코드·도구,미확인,https://github.com/openai/DALL-E,PyTorch package for the discrete VAE used for DALL·E.,미확인,미확인,2026-11-30,2024-01-31,보류,보관됨(archived)
-plugins,플러그인,미확인,https://github.com/openai/plugins,OpenAI Plugins,플러그인 탐색,미확인,2026-11-30,2026-11-18,후보,
-tart,코드·도구,미확인,https://github.com/openai/tart,macOS and Linux VMs on Apple Silicon to use in CI and other automations,연구·데이터,미확인,2026-11-30,2026-11-17,보류,
-jukebox,코드·도구,미확인,https://github.com/openai/jukebox,"Code for the paper ""Jukebox: A Generative Model for Music""",미확인,미확인,2026-11-30,2024-06-19,보류,보관됨(archived)
-universe,코드·도구,미확인,https://github.com/openai/universe,"Universe: a software platform for measuring and training an AI's general intelligence across the world's supply of games, websites and other applications.",미확인,MIT,2026-11-30,2018-04-05,보류,보관됨(archived)
-guided-diffusion,코드·도구,미확인,https://github.com/openai/guided-diffusion,설명 없음,연구·데이터,MIT,2026-11-30,2024-07-02,보류,
-openai-realtime-agents,코드·도구,미확인,https://github.com/openai/openai-realtime-agents,"This is a simple demonstration of more advanced, agentic patterns built on top of the Realtime API.",개발 자동화,MIT,2026-11-30,2026-01-07,후보,
-point-e,코드·도구,미확인,https://github.com/openai/point-e,Point cloud diffusion for 3D model synthesis,연구·데이터,MIT,2026-11-30,2024-07-04,보류,
-openai-cs-agents-demo,코드·도구,미확인,https://github.com/openai/openai-cs-agents-demo,Demo of a customer service use case implemented with the OpenAI Agents SDK,개발 자동화,MIT,2026-11-30,2025-12-18,후보,
-consistency_models,코드·도구,미확인,https://github.com/openai/consistency_models,Official repo for consistency models.,미확인,MIT,2026-11-30,2024-03-22,보류,보관됨(archived)
-parameter-golf,코드·도구,미확인,https://github.com/openai/parameter-golf,Train the smallest LM you can that fits in 16MB. Best model wins!,연구·데이터,MIT,2026-11-30,2026-10-22,보류,
-simple-evals,코드·도구,미확인,https://github.com/openai/simple-evals,설명 없음,연구·데이터,MIT,2026-11-30,2026-04-22,보류,
-harmony,코드·도구,미확인,https://github.com/openai/harmony,Renderer for the harmony response format to be used with gpt-oss,개발 라이브러리,Apache-2.0,2026-11-30,2026-04-08,보류,
-grok,코드·도구,미확인,https://github.com/openai/grok,설명 없음,미확인,MIT,2026-11-30,2024-03-19,보류,보관됨(archived)
-plugins-quickstart,플러그인,미확인,https://github.com/openai/plugins-quickstart,Get a ChatGPT plugin up and running in under 5 minutes!,미확인,MIT,2026-11-30,2024-01-30,보류,보관됨(archived)
-transformer-debugger,코드·도구,미확인,https://github.com/openai/transformer-debugger,설명 없음,연구·데이터,MIT,2026-11-30,2026-04-15,보류,
-openai-agents-js,코드·도구,미확인,https://github.com/openai/openai-agents-js,"A lightweight, powerful framework for multi-agent workflows and voice agents",개발 자동화,MIT,2026-11-30,2026-11-30,후보,
-improved-diffusion,코드·도구,미확인,https://github.com/openai/improved-diffusion,Release for Improved Denoising Diffusion Probabilistic Models,미확인,MIT,2026-11-30,2024-07-18,후보,
-glide-text2im,코드·도구,미확인,https://github.com/openai/glide-text2im,GLIDE: a diffusion-based text-conditional image synthesis model,미확인,MIT,2026-11-30,2024-03-08,보류,보관됨(archived)
-openai-realtime-console,코드·도구,미확인,https://github.com/openai/openai-realtime-console,"React app for inspecting, building and debugging with the Realtime API",미확인,MIT,2026-11-30,2025-08-28,후보,
-retro,코드·도구,미확인,https://github.com/openai/retro,Retro Games in Gym,미확인,MIT,2026-11-30,2024-02-22,보류,보관됨(archived)
-openai-go,코드·도구,미확인,https://github.com/openai/openai-go,The official Go library for the OpenAI API,미확인,Apache-2.0,2026-11-30,2026-11-26,후보,
-human-eval,코드·도구,미확인,https://github.com/openai/human-eval,"Code for the paper ""Evaluating Large Language Models Trained on Code""",미확인,MIT,2026-11-30,2026-10-16,후보,
-glow,코드·도구,미확인,https://github.com/openai/glow,"Code for reproducing results in ""Glow: Generative Flow with Invertible 1x1 Convolutions""",미확인,MIT,2026-11-30,2024-07-23,보류,보관됨(archived)
-mujoco-py,코드·도구,미확인,https://github.com/openai/mujoco-py,"MuJoCo is a physics engine for detailed, efficient rigid body simulations with contacts. mujoco-py allows using MuJoCo from Python 3.",미확인,미확인,2026-11-30,2023-12-10,보류,보관됨(archived)
-openai-fm,코드·도구,미확인,https://github.com/openai/openai-fm,"Code for openai.fm, a demo for the OpenAI Speech API",미확인,MIT,2026-11-30,2026-03-03,후보,
-privacy-filter,코드·도구,미확인,https://github.com/openai/privacy-filter,OpenAI Privacy Filter,미확인,Apache-2.0,2026-11-30,2026-04-22,후보,
-multiagent-particle-envs,코드·도구,미확인,https://github.com/openai/multiagent-particle-envs,"Code for a multi-agent particle environment used in the paper ""Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments""",미확인,MIT,2026-11-30,2024-04-09,보류,보관됨(archived)
-openai-dotnet,코드·도구,미확인,https://github.com/openai/openai-dotnet,The official .NET library for the OpenAI API,미확인,MIT,2026-11-30,2026-11-28,후보,
-openai-quickstart-node,학습자료,미확인,https://github.com/openai/openai-quickstart-node,Node.js example app from the OpenAI API quickstart tutorial,미확인,MIT,2026-11-30,2025-09-24,후보,
-openai-openapi,코드·도구,미확인,https://github.com/openai/openai-openapi,OpenAPI specification for the OpenAI API,미확인,MIT,2026-11-30,2026-11-27,후보,
-weak-to-strong,코드·도구,미확인,https://github.com/openai/weak-to-strong,설명 없음,미확인,MIT,2026-11-30,2024-05-19,보류,보관됨(archived)
-openai-apps-sdk-examples,코드·도구,미확인,https://github.com/openai/openai-apps-sdk-examples,Example apps for the Apps SDK,미확인,MIT,2026-11-30,2026-04-15,후보,
-improved-gan,코드·도구,미확인,https://github.com/openai/improved-gan,"Code for the paper ""Improved Techniques for Training GANs""",미확인,미확인,2026-11-30,2018-11-21,보류,보관됨(archived)
-finetune-transformer-lm,코드·도구,미확인,https://github.com/openai/finetune-transformer-lm,"Code and model for the paper ""Improving Language Understanding by Generative Pre-Training""",미확인,MIT,2026-11-30,2019-01-25,보류,보관됨(archived)
-consistencydecoder,코드·도구,미확인,https://github.com/openai/consistencydecoder,Consistency Distilled Diff VAE,미확인,MIT,2026-11-30,2023-11-07,보류,보관됨(archived)
-roboschool,코드·도구,미확인,https://github.com/openai/roboschool,"DEPRECATED: Open-source software for robot simulation, integrated with OpenAI Gym.",미확인,미확인,2026-11-30,2023-04-02,보류,보관됨(archived)
-NavierStokesAndEuler,코드·도구,미확인,https://github.com/openai/NavierStokesAndEuler,Lean certificates accompanying Navier-Stokes and Euler results,미확인,Apache-2.0,2026-11-30,2026-09-10,후보,
-prm800k,코드·도구,미확인,https://github.com/openai/prm800k,"800,000 step-level correctness labels on LLM solutions to MATH problems",미확인,MIT,2026-11-30,2023-06-01,보류,보관됨(archived)
-image-gpt,코드·도구,미확인,https://github.com/openai/image-gpt,설명 없음,미확인,미확인,2026-11-30,2022-04-29,보류,보관됨(archived)
-gpt-2-output-dataset,코드·도구,미확인,https://github.com/openai/gpt-2-output-dataset,"Dataset of GPT-2 outputs for research in detection, biases, and more",미확인,MIT,2026-11-30,2023-12-13,보류,보관됨(archived)
-maddpg,코드·도구,미확인,https://github.com/openai/maddpg,"Code for the MADDPG algorithm from the paper ""Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments""",미확인,MIT,2026-11-30,2024-04-01,보류,보관됨(archived)
-chatkit-js,코드·도구,미확인,https://github.com/openai/chatkit-js,설명 없음,미확인,Apache-2.0,2026-11-30,2026-07-31,후보,
-pixel-cnn,코드·도구,미확인,https://github.com/openai/pixel-cnn,"Code for the paper ""PixelCNN++: A PixelCNN Implementation with Discretized Logistic Mixture Likelihood and Other Modifications""",미확인,미확인,2026-11-30,2020-02-03,보류,보관됨(archived)
-openai-assistants-quickstart,코드·도구,미확인,https://github.com/openai/openai-assistants-quickstart,OpenAI Assistants API quickstart with Next.js.,미확인,MIT,2026-11-30,2025-03-07,후보,
-openai-cua-sample-app,코드·도구,미확인,https://github.com/openai/openai-cua-sample-app,Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments.,미확인,MIT,2026-11-30,2026-10-19,후보,
-gpt-5-coding-examples,코드·도구,미확인,https://github.com/openai/gpt-5-coding-examples,GPT-5 coding examples,미확인,MIT,2026-11-30,2025-12-11,후보,
-openai-quickstart-python,학습자료,미확인,https://github.com/openai/openai-quickstart-python,Python example app from the OpenAI API quickstart tutorial,미확인,MIT,2026-11-30,2024-06-14,후보,
-multi-agent-emergence-environments,코드·도구,미확인,https://github.com/openai/multi-agent-emergence-environments,"Environment generation code for the paper ""Emergent Tool Use From Multi-Agent Autocurricula""",미확인,MIT,2026-11-30,2024-07-30,보류,보관됨(archived)
-gpt-discord-bot,코드·도구,미확인,https://github.com/openai/gpt-discord-bot,"Example Discord bot written in Python that uses the completions API to have conversations with the `text-davinci-003` model, and the moderations API to filter the messages.",미확인,MIT,2026-11-30,2024-06-07,후보,
-mle-bench,코드·도구,미확인,https://github.com/openai/mle-bench,MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering,미확인,미확인,2026-11-30,2026-04-24,후보,
-Video-Pre-Training,코드·도구,미확인,https://github.com/openai/Video-Pre-Training,Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos,미확인,MIT,2026-11-30,2025-09-03,후보,
-requests-for-research,코드·도구,미확인,https://github.com/openai/requests-for-research,A living collection of deep learning problems,미확인,미확인,2026-11-30,2024-05-03,보류,보관됨(archived)
-neural-mmo,코드·도구,미확인,https://github.com/openai/neural-mmo,"Code for the paper ""Neural MMO: A Massively Multiagent Game Environment for Training and Evaluating Intelligent Agents""",미확인,MIT,2026-11-30,2023-07-21,보류,보관됨(archived)
-evolution-strategies-starter,코드·도구,미확인,https://github.com/openai/evolution-strategies-starter,"Code for the paper ""Evolution Strategies as a Scalable Alternative to Reinforcement Learning""",미확인,MIT,2026-11-30,2019-10-31,보류,보관됨(archived)
-sparse_attention,코드·도구,미확인,https://github.com/openai/sparse_attention,"Examples of using sparse attention, as in ""Generating Long Sequences with Sparse Transformers""",미확인,미확인,2026-11-30,2020-08-12,보류,보관됨(archived)
-openai-realtime-embedded,코드·도구,미확인,https://github.com/openai/openai-realtime-embedded,Instructions on how to use the Realtime API on Microcontrollers and Embedded Platforms,미확인,MIT,2026-11-30,2025-03-25,후보,
+codex,코드·도구,미확인,https://github.com/openai/codex,Lightweight coding agent that runs in your terminal,개발 자동화,Apache-2.0,2026-12-02,2026-12-02,후보,
+whisper,코드·도구,미확인,https://github.com/openai/whisper,Robust Speech Recognition via Large-Scale Weak Supervision,음성 변환(개발 필요),MIT,2026-12-02,2026-08-31,후보,
+openai-cookbook,학습자료,미확인,https://github.com/openai/openai-cookbook,Examples and guides for using the OpenAI API,학습,MIT,2026-12-02,2026-12-01,후보,
+gym,코드·도구,미확인,https://github.com/openai/gym,A toolkit for developing and comparing reinforcement learning algorithms.,미확인,미확인,2026-12-02,2026-03-26,보류,보관됨(archived)
+codex-plugin-cc,플러그인,미확인,https://github.com/openai/codex-plugin-cc,Use Codex from Claude Code to review code or delegate tasks.,플러그인 탐색,Apache-2.0,2026-12-02,2026-07-08,후보,
+CLIP,코드·도구,미확인,https://github.com/openai/CLIP,"CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",연구·데이터,MIT,2026-12-02,2026-03-25,보류,
+openai-python,코드·도구,미확인,https://github.com/openai/openai-python,The official Python library for the OpenAI API,개발 라이브러리,Apache-2.0,2026-12-02,2026-12-02,보류,
+openai-agents-python,코드·도구,미확인,https://github.com/openai/openai-agents-python,"A lightweight, powerful framework for multi-agent workflows",개발 자동화,MIT,2026-12-02,2026-12-02,후보,
+skills,스킬,미확인,https://github.com/openai/skills,Skills Catalog for Codex,플러그인 탐색,미확인,2026-12-02,2026-10-28,후보,
+symphony,코드·도구,미확인,https://github.com/openai/symphony,"Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",개발 자동화,Apache-2.0,2026-12-02,2026-09-15,후보,
+gpt-2,코드·도구,미확인,https://github.com/openai/gpt-2,"Code for the paper ""Language Models are Unsupervised Multitask Learners""",미확인,미확인,2026-12-02,2024-08-14,보류,보관됨(archived)
+swarm,코드·도구,미확인,https://github.com/openai/swarm,"Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",연구·데이터,MIT,2026-12-02,2026-04-15,보류,
+chatgpt-retrieval-plugin,플러그인,미확인,https://github.com/openai/chatgpt-retrieval-plugin,The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language.,미확인,MIT,2026-12-02,2024-07-04,보류,보관됨(archived)
+gpt-oss,코드·도구,미확인,https://github.com/openai/gpt-oss,gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI,연구·데이터,Apache-2.0,2026-12-02,2026-10-29,보류,
+evals,코드·도구,미확인,https://github.com/openai/evals,"Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",연구·데이터,미확인,2026-12-02,2026-04-14,보류,
+tiktoken,코드·도구,미확인,https://github.com/openai/tiktoken,tiktoken is a fast BPE tokeniser for use with OpenAI's models.,개발 라이브러리,MIT,2026-12-02,2026-11-08,보류,
+math,코드·도구,미확인,https://github.com/openai/math,설명 없음,연구·데이터,Apache-2.0,2026-12-02,2026-11-25,보류,
+baselines,코드·도구,미확인,https://github.com/openai/baselines,OpenAI Baselines: high-quality implementations of reinforcement learning algorithms,연구·데이터,MIT,2026-12-02,2024-08-01,보류,
+gpt-3,코드·도구,미확인,https://github.com/openai/gpt-3,GPT-3: Language Models are Few-Shot Learners,미확인,미확인,2026-12-02,2020-09-18,보류,보관됨(archived)
+codex-security,코드·도구,미확인,https://github.com/openai/codex-security,"OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",개발 자동화,Apache-2.0,2026-12-02,2026-12-01,후보,
+shap-e,코드·도구,미확인,https://github.com/openai/shap-e,Generate 3D objects conditioned on text or images,연구·데이터,MIT,2026-12-02,2024-06-22,보류,
+spinningup,코드·도구,미확인,https://github.com/openai/spinningup,An educational resource to help anyone learn deep reinforcement learning.,연구·데이터,MIT,2026-12-02,2024-08-05,보류,
+openai-node,코드·도구,미확인,https://github.com/openai/openai-node,Official JavaScript / TypeScript library for the OpenAI API,개발 라이브러리,Apache-2.0,2026-12-02,2026-12-02,보류,
+DALL-E,코드·도구,미확인,https://github.com/openai/DALL-E,PyTorch package for the discrete VAE used for DALL·E.,미확인,미확인,2026-12-02,2024-01-31,보류,보관됨(archived)
+plugins,플러그인,미확인,https://github.com/openai/plugins,OpenAI Plugins,플러그인 탐색,미확인,2026-12-02,2026-11-18,후보,
+tart,코드·도구,미확인,https://github.com/openai/tart,macOS and Linux VMs on Apple Silicon to use in CI and other automations,연구·데이터,미확인,2026-12-02,2026-12-01,보류,
+jukebox,코드·도구,미확인,https://github.com/openai/jukebox,"Code for the paper ""Jukebox: A Generative Model for Music""",미확인,미확인,2026-12-02,2024-06-19,보류,보관됨(archived)
+universe,코드·도구,미확인,https://github.com/openai/universe,"Universe: a software platform for measuring and training an AI's general intelligence across the world's supply of games, websites and other applications.",미확인,MIT,2026-12-02,2018-04-05,보류,보관됨(archived)
+guided-diffusion,코드·도구,미확인,https://github.com/openai/guided-diffusion,설명 없음,연구·데이터,MIT,2026-12-02,2024-07-02,보류,
+openai-realtime-agents,코드·도구,미확인,https://github.com/openai/openai-realtime-agents,"This is a simple demonstration of more advanced, agentic patterns built on top of the Realtime API.",개발 자동화,MIT,2026-12-02,2026-01-07,후보,
+point-e,코드·도구,미확인,https://github.com/openai/point-e,Point cloud diffusion for 3D model synthesis,연구·데이터,MIT,2026-12-02,2024-07-04,보류,
+openai-cs-agents-demo,코드·도구,미확인,https://github.com/openai/openai-cs-agents-demo,Demo of a customer service use case implemented with the OpenAI Agents SDK,개발 자동화,MIT,2026-12-02,2025-12-18,후보,
+consistency_models,코드·도구,미확인,https://github.com/openai/consistency_models,Official repo for consistency models.,미확인,MIT,2026-12-02,2024-03-22,보류,보관됨(archived)
+parameter-golf,코드·도구,미확인,https://github.com/openai/parameter-golf,Train the smallest LM you can that fits in 16MB. Best model wins!,연구·데이터,MIT,2026-12-02,2026-10-22,보류,
+simple-evals,코드·도구,미확인,https://github.com/openai/simple-evals,설명 없음,연구·데이터,MIT,2026-12-02,2026-04-22,보류,
+harmony,코드·도구,미확인,https://github.com/openai/harmony,Renderer for the harmony response format to be used with gpt-oss,개발 라이브러리,Apache-2.0,2026-12-02,2026-04-08,보류,
+grok,코드·도구,미확인,https://github.com/openai/grok,설명 없음,미확인,MIT,2026-12-02,2024-03-19,보류,보관됨(archived)
+plugins-quickstart,플러그인,미확인,https://github.com/openai/plugins-quickstart,Get a ChatGPT plugin up and running in under 5 minutes!,미확인,MIT,2026-12-02,2024-01-30,보류,보관됨(archived)
+transformer-debugger,코드·도구,미확인,https://github.com/openai/transformer-debugger,설명 없음,연구·데이터,MIT,2026-12-02,2026-04-15,보류,
+openai-agents-js,코드·도구,미확인,https://github.com/openai/openai-agents-js,"A lightweight, powerful framework for multi-agent workflows and voice agents",개발 자동화,MIT,2026-12-02,2026-12-02,후보,
+improved-diffusion,코드·도구,미확인,https://github.com/openai/improved-diffusion,Release for Improved Denoising Diffusion Probabilistic Models,미확인,MIT,2026-12-02,2024-07-18,후보,
+glide-text2im,코드·도구,미확인,https://github.com/openai/glide-text2im,GLIDE: a diffusion-based text-conditional image synthesis model,미확인,MIT,2026-12-02,2024-03-08,보류,보관됨(archived)
+openai-realtime-console,코드·도구,미확인,https://github.com/openai/openai-realtime-console,"React app for inspecting, building and debugging with the Realtime API",미확인,MIT,2026-12-02,2025-08-28,후보,
+retro,코드·도구,미확인,https://github.com/openai/retro,Retro Games in Gym,미확인,MIT,2026-12-02,2024-02-22,보류,보관됨(archived)
+openai-go,코드·도구,미확인,https://github.com/openai/openai-go,The official Go library for the OpenAI API,미확인,Apache-2.0,2026-12-02,2026-12-02,후보,
+human-eval,코드·도구,미확인,https://github.com/openai/human-eval,"Code for the paper ""Evaluating Large Language Models Trained on Code""",미확인,MIT,2026-12-02,2026-10-16,후보,
+glow,코드·도구,미확인,https://github.com/openai/glow,"Code for reproducing results in ""Glow: Generative Flow with Invertible 1x1 Convolutions""",미확인,MIT,2026-12-02,2024-07-23,보류,보관됨(archived)
+mujoco-py,코드·도구,미확인,https://github.com/openai/mujoco-py,"MuJoCo is a physics engine for detailed, efficient rigid body simulations with contacts. mujoco-py allows using MuJoCo from Python 3.",미확인,미확인,2026-12-02,2023-12-10,보류,보관됨(archived)
+openai-fm,코드·도구,미확인,https://github.com/openai/openai-fm,"Code for openai.fm, a demo for the OpenAI Speech API",미확인,MIT,2026-12-02,2026-03-03,후보,
+privacy-filter,코드·도구,미확인,https://github.com/openai/privacy-filter,OpenAI Privacy Filter,미확인,Apache-2.0,2026-12-02,2026-04-22,후보,
+multiagent-particle-envs,코드·도구,미확인,https://github.com/openai/multiagent-particle-envs,"Code for a multi-agent particle environment used in the paper ""Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments""",미확인,MIT,2026-12-02,2024-04-09,보류,보관됨(archived)
+openai-dotnet,코드·도구,미확인,https://github.com/openai/openai-dotnet,The official .NET library for the OpenAI API,미확인,MIT,2026-12-02,2026-12-01,후보,
+openai-quickstart-node,학습자료,미확인,https://github.com/openai/openai-quickstart-node,Node.js example app from the OpenAI API quickstart tutorial,미확인,MIT,2026-12-02,2025-09-24,후보,
+openai-openapi,코드·도구,미확인,https://github.com/openai/openai-openapi,OpenAPI specification for the OpenAI API,미확인,MIT,2026-12-02,2026-12-02,후보,
+weak-to-strong,코드·도구,미확인,https://github.com/openai/weak-to-strong,설명 없음,미확인,MIT,2026-12-02,2024-05-19,보류,보관됨(archived)
+openai-apps-sdk-examples,코드·도구,미확인,https://github.com/openai/openai-apps-sdk-examples,Example apps for the Apps SDK,미확인,MIT,2026-12-02,2026-04-15,후보,
+improved-gan,코드·도구,미확인,https://github.com/openai/improved-gan,"Code for the paper ""Improved Techniques for Training GANs""",미확인,미확인,2026-12-02,2018-11-21,보류,보관됨(archived)
+finetune-transformer-lm,코드·도구,미확인,https://github.com/openai/finetune-transformer-lm,"Code and model for the paper ""Improving Language Understanding by Generative Pre-Training""",미확인,MIT,2026-12-02,2019-01-25,보류,보관됨(archived)
+consistencydecoder,코드·도구,미확인,https://github.com/openai/consistencydecoder,Consistency Distilled Diff VAE,미확인,MIT,2026-12-02,2023-11-07,보류,보관됨(archived)
+roboschool,코드·도구,미확인,https://github.com/openai/roboschool,"DEPRECATED: Open-source software for robot simulation, integrated with OpenAI Gym.",미확인,미확인,2026-12-02,2023-04-02,보류,보관됨(archived)
+NavierStokesAndEuler,코드·도구,미확인,https://github.com/openai/NavierStokesAndEuler,Lean certificates accompanying Navier-Stokes and Euler results,미확인,Apache-2.0,2026-12-02,2026-09-10,후보,
+prm800k,코드·도구,미확인,https://github.com/openai/prm800k,"800,000 step-level correctness labels on LLM solutions to MATH problems",미확인,MIT,2026-12-02,2023-06-01,보류,보관됨(archived)
+image-gpt,코드·도구,미확인,https://github.com/openai/image-gpt,설명 없음,미확인,미확인,2026-12-02,2022-04-29,보류,보관됨(archived)
+gpt-2-output-dataset,코드·도구,미확인,https://github.com/openai/gpt-2-output-dataset,"Dataset of GPT-2 outputs for research in detection, biases, and more",미확인,MIT,2026-12-02,2023-12-13,보류,보관됨(archived)
+maddpg,코드·도구,미확인,https://github.com/openai/maddpg,"Code for the MADDPG algorithm from the paper ""Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments""",미확인,MIT,2026-12-02,2024-04-01,보류,보관됨(archived)
+chatkit-js,코드·도구,미확인,https://github.com/openai/chatkit-js,설명 없음,미확인,Apache-2.0,2026-12-02,2026-07-31,후보,
+pixel-cnn,코드·도구,미확인,https://github.com/openai/pixel-cnn,"Code for the paper ""PixelCNN++: A PixelCNN Implementation with Discretized Logistic Mixture Likelihood and Other Modifications""",미확인,미확인,2026-12-02,2020-02-03,보류,보관됨(archived)
+openai-assistants-quickstart,코드·도구,미확인,https://github.com/openai/openai-assistants-quickstart,OpenAI Assistants API quickstart with Next.js.,미확인,MIT,2026-12-02,2025-03-07,후보,
+openai-cua-sample-app,코드·도구,미확인,https://github.com/openai/openai-cua-sample-app,Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments.,미확인,MIT,2026-12-02,2026-10-19,후보,
+gpt-5-coding-examples,코드·도구,미확인,https://github.com/openai/gpt-5-coding-examples,GPT-5 coding examples,미확인,MIT,2026-12-02,2025-12-11,후보,
+openai-quickstart-python,학습자료,미확인,https://github.com/openai/openai-quickstart-python,Python example app from the OpenAI API quickstart tutorial,미확인,MIT,2026-12-02,2024-06-14,후보,
+multi-agent-emergence-environments,코드·도구,미확인,https://github.com/openai/multi-agent-emergence-environments,"Environment generation code for the paper ""Emergent Tool Use From Multi-Agent Autocurricula""",미확인,MIT,2026-12-02,2024-07-30,보류,보관됨(archived)
+gpt-discord-bot,코드·도구,미확인,https://github.com/openai/gpt-discord-bot,"Example Discord bot written in Python that uses the completions API to have conversations with the `text-davinci-003` model, and the moderations API to filter the messages.",미확인,MIT,2026-12-02,2024-06-07,후보,
+mle-bench,코드·도구,미확인,https://github.com/openai/mle-bench,MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering,미확인,미확인,2026-12-02,2026-04-24,후보,
+Video-Pre-Training,코드·도구,미확인,https://github.com/openai/Video-Pre-Training,Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos,미확인,MIT,2026-12-02,2025-09-03,후보,
+requests-for-research,코드·도구,미확인,https://github.com/openai/requests-for-research,A living collection of deep learning problems,미확인,미확인,2026-12-02,2024-05-03,보류,보관됨(archived)
+neural-mmo,코드·도구,미확인,https://github.com/openai/neural-mmo,"Code for the paper ""Neural MMO: A Massively Multiagent Game Environment for Training and Evaluating Intelligent Agents""",미확인,MIT,2026-12-02,2023-07-21,보류,보관됨(archived)
+evolution-strategies-starter,코드·도구,미확인,https://github.com/openai/evolution-strategies-starter,"Code for the paper ""Evolution Strategies as a Scalable Alternative to Reinforcement Learning""",미확인,MIT,2026-12-02,2019-10-31,보류,보관됨(archived)
+sparse_attention,코드·도구,미확인,https://github.com/openai/sparse_attention,"Examples of using sparse attention, as in ""Generating Long Sequences with Sparse Transformers""",미확인,미확인,2026-12-02,2020-08-12,보류,보관됨(archived)
+openai-realtime-embedded,코드·도구,미확인,https://github.com/openai/openai-realtime-embedded,Instructions on how to use the Realtime API on Microcontrollers and Embedded Platforms,미확인,MIT,2026-12-02,2025-03-25,후보,
+openai-java,코드·도구,미확인,https://github.com/openai/openai-java,The official Java library for the OpenAI API,미확인,Apache-2.0,2026-12-02,2026-12-02,후보,
+generating-reviews-discovering-sentiment,코드·도구,미확인,https://github.com/openai/generating-reviews-discovering-sentiment,"Code for ""Learning to Generate Reviews and Discovering Sentiment""",미확인,MIT,2026-12-02,2023-06-28,보류,보관됨(archived)
+php2shell-checker,코드·도구,미확인,https://github.com/openai/php2shell-checker,설명 없음,미확인,Apache-2.0,2026-12-02,2026-10-22,후보,
+grade-school-math,코드·도구,미확인,https://github.com/openai/grade-school-math,설명 없음,미확인,미확인,2026-12-02,2024-01-21,보류,보관됨(archived)
+SWELancer-Benchmark,코드·도구,미확인,https://github.com/openai/SWELancer-Benchmark,"This repo contains the dataset and code for the paper ""SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?""",미확인,미확인,2026-12-02,2025-07-18,보류,보관됨(archived)
+lm-human-preferences,코드·도구,미확인,https://github.com/openai/lm-human-preferences,Code for the paper Fine-Tuning Language Models from Human Preferences,미확인,MIT,2026-12-02,2023-07-25,보류,보관됨(archived)
+frontier-evals,코드·도구,미확인,https://github.com/openai/frontier-evals,OpenAI Frontier Evals,미확인,MIT,2026-12-02,2026-10-12,후보,
+codex-action,코드·도구,미확인,https://github.com/openai/codex-action,설명 없음,미확인,Apache-2.0,2026-12-02,2026-11-18,후보,
+following-instructions-human-feedback,코드·도구,미확인,https://github.com/openai/following-instructions-human-feedback,설명 없음,미확인,미확인,2026-12-02,2022-12-11,보류,보관됨(archived)
+mcp-extensions,플러그인,미확인,https://github.com/openai/mcp-extensions,"Build plugins that feel like native, first-class features of ChatGPT.",미확인,Apache-2.0,2026-12-02,2026-11-10,후보,
+procgen,코드·도구,미확인,https://github.com/openai/procgen,Procgen Benchmark: Procedurally-Generated Game-Like Gym-Environments,미확인,MIT,2026-12-02,2026-03-27,후보,
+openai-cli,코드·도구,미확인,https://github.com/openai/openai-cli,Official CLI for the OpenAI API,미확인,Apache-2.0,2026-12-02,2026-12-02,후보,
+codex-universal,코드·도구,미확인,https://github.com/openai/codex-universal,Base docker image used in Codex environments,미확인,미확인,2026-12-02,2026-05-02,후보,
+universe-starter-agent,코드·도구,미확인,https://github.com/openai/universe-starter-agent,A starter agent that can solve a number of universe environments.,미확인,MIT,2026-12-02,2018-04-07,보류,보관됨(archived)
+apps-sdk-ui,코드·도구,미확인,https://github.com/openai/apps-sdk-ui,설명 없음,미확인,MIT,2026-12-02,2026-05-20,후보,
+automated-interpretability,코드·도구,미확인,https://github.com/openai/automated-interpretability,설명 없음,미확인,미확인,2026-12-02,2024-03-06,보류,보관됨(archived)
+InfoGAN,코드·도구,미확인,https://github.com/openai/InfoGAN,"Code for reproducing key results in the paper ""InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets""",미확인,미확인,2026-12-02,2021-03-25,보류,보관됨(archived)
+blocksparse,코드·도구,미확인,https://github.com/openai/blocksparse,Efficient GPU kernels for block-sparse matrix multiplication and convolution,미확인,MIT,2026-12-02,2023-06-08,보류,보관됨(archived)
+summarize-from-feedback,코드·도구,미확인,https://github.com/openai/summarize-from-feedback,"Code for ""Learning to summarize from human feedback""",미확인,미확인,2026-12-02,2023-09-05,보류,보관됨(archived)
+supervised-reptile,코드·도구,미확인,https://github.com/openai/supervised-reptile,"Code for the paper ""On First-Order Meta-Learning Algorithms""",미확인,MIT,2026-12-02,2023-05-20,보류,보관됨(archived)
+dalle-2-preview,코드·도구,미확인,https://github.com/openai/dalle-2-preview,설명 없음,미확인,미확인,2026-12-02,2022-07-20,보류,보관됨(archived)
+openai-realtime-api-beta,코드·도구,미확인,https://github.com/openai/openai-realtime-api-beta,Node.js + JavaScript reference client for the Realtime API (beta),미확인,MIT,2026-12-02,2024-11-07,후보,
+random-network-distillation,코드·도구,미확인,https://github.com/openai/random-network-distillation,"Code for the paper ""Exploration by Random Network Distillation""",미확인,미확인,2026-12-02,2020-10-01,보류,보관됨(archived)
+openai-chatkit-starter-app,코드·도구,미확인,https://github.com/openai/openai-chatkit-starter-app,Starter app to build with OpenAI ChatKit + Agent Builder,미확인,MIT,2026-12-02,2026-03-27,후보,
+realtime-voice-component,코드·도구,미확인,https://github.com/openai/realtime-voice-component,설명 없음,미확인,Apache-2.0,2026-12-02,2026-04-27,후보,
+openai-responses-starter-app,코드·도구,미확인,https://github.com/openai/openai-responses-starter-app,Starter app to build with the OpenAI Responses API,미확인,미확인,2026-12-02,2025-12-15,후보,
+kubernetes-ec2-autoscaler,코드·도구,미확인,https://github.com/openai/kubernetes-ec2-autoscaler,A batch-optimized scaling manager for Kubernetes,미확인,MIT,2026-12-02,2019-06-07,보류,보관됨(archived)
+build-hours,코드·도구,미확인,https://github.com/openai/build-hours,Build hours code to share.,미확인,MIT,2026-12-02,2026-11-13,후보,
+model_spec,코드·도구,미확인,https://github.com/openai/model_spec,The OpenAI Model Spec,미확인,CC0-1.0,2026-12-02,2026-11-12,후보,
+multiagent-competition,코드·도구,미확인,https://github.com/openai/multiagent-competition," Code for the paper ""Emergent Complexity via Multi-agent Competition""",미확인,미확인,2026-12-02,2023-04-02,보류,보관됨(archived)
+large-scale-curiosity,코드·도구,미확인,https://github.com/openai/large-scale-curiosity,"Code for the paper ""Large-Scale Study of Curiosity-Driven Learning""",미확인,미확인,2026-12-02,2021-08-12,보류,보관됨(archived)
+openai-testing-agent-demo,코드·도구,미확인,https://github.com/openai/openai-testing-agent-demo,Demo of a UI testing agent using the OpenAI CUA model and the Responses API.,미확인,미확인,2026-12-02,2025-06-17,후보,
+imitation,코드·도구,미확인,https://github.com/openai/imitation," Code for the paper ""Generative Adversarial Imitation Learning""",미확인,MIT,2026-12-02,2018-11-22,보류,보관됨(archived)
+openai-structured-outputs-samples,코드·도구,미확인,https://github.com/openai/openai-structured-outputs-samples,Sample apps to help developers get started with Structured Outputs,미확인,MIT,2026-12-02,2025-12-15,후보,
+openai-chatkit-advanced-samples,코드·도구,미확인,https://github.com/openai/openai-chatkit-advanced-samples,Starter app to build with OpenAI ChatKit SDK,미확인,미확인,2026-12-02,2026-08-01,후보,
+tunnel-client,코드·도구,미확인,https://github.com/openai/tunnel-client,"Customer-run client for Secure MCP Tunnel: connect private or localhost MCP servers to ChatGPT, Codex, the Responses API, and AgentKit without exposing them to the public internet.",미확인,Apache-2.0,2026-12-02,2026-12-02,후보,
+deeptype,코드·도구,미확인,https://github.com/openai/deeptype," Code for the paper ""DeepType: Multilingual Entity Linking by Neural Type System Evolution""",미확인,미확인,2026-12-02,2023-04-02,보류,보관됨(archived)
+orchard,코드·도구,미확인,https://github.com/openai/orchard,Orchestrator for running Tart Virtual Machines on a cluster of Apple Silicon devices,미확인,미확인,2026-12-02,2026-11-26,후보,
+mlsh,코드·도구,미확인,https://github.com/openai/mlsh," Code for the paper ""Meta-Learning Shared Hierarchies""",미확인,미확인,2026-12-02,2023-07-06,보류,보관됨(archived)
+sparse_autoencoder,코드·도구,미확인,https://github.com/openai/sparse_autoencoder,설명 없음,미확인,MIT,2026-12-02,2024-07-19,후보,

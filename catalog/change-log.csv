@@ -212,3 +212,80 @@
 2026-11-30,오픈AI 공식,evolution-strategies-starter,신규,후보로 등록
 2026-11-30,오픈AI 공식,sparse_attention,신규,후보로 등록
 2026-11-30,오픈AI 공식,openai-realtime-embedded,신규,후보로 등록
+2026-12-02,앤트로픽 공식,skills,업데이트,최근 변경 2026-11-16 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-code,업데이트,최근 변경 2026-11-30 -> 2026-12-02
+2026-12-02,앤트로픽 공식,claude-plugins-official,업데이트,최근 변경 2026-11-29 -> 2026-12-02
+2026-12-02,앤트로픽 공식,financial-services,업데이트,최근 변경 2026-11-12 -> 2026-11-30
+2026-12-02,앤트로픽 공식,knowledge-work-plugins,업데이트,최근 변경 2026-11-26 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-code-action,업데이트,최근 변경 2026-11-25 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-for-legal,업데이트,최근 변경 2026-11-24 -> 2026-11-30
+2026-12-02,앤트로픽 공식,claude-agent-sdk-python,업데이트,최근 변경 2026-11-25 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-plugins-community,업데이트,최근 변경 2026-11-23 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-sdk-python,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-sdk-typescript,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-agent-sdk-typescript,업데이트,최근 변경 2026-11-25 -> 2026-12-01
+2026-12-02,앤트로픽 공식,oss-scanner,업데이트,최근 변경 2026-11-29 -> 2026-12-02
+2026-12-02,앤트로픽 공식,formal-math,업데이트,최근 변경 2026-11-27 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-code-playground,업데이트,최근 변경 2026-11-06 -> 2026-11-30
+2026-12-02,앤트로픽 공식,anthropic-sdk-go,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-code-base-action,업데이트,최근 변경 2026-11-25 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-cli,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,k12-teacher-skills,업데이트,최근 변경 2026-11-21 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-sdk-java,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-sdk-ruby,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-sdk-csharp,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,anthropic-sdk-php,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,claude-for-financial-advisors,업데이트,최근 변경 2026-11-26 -> 2026-11-30
+2026-12-02,앤트로픽 공식,homebrew-tap,업데이트,최근 변경 2026-11-24 -> 2026-12-01
+2026-12-02,앤트로픽 공식,art-paper-data,신규,후보로 등록
+2026-12-02,오픈AI 공식,codex,업데이트,최근 변경 2026-11-30 -> 2026-12-02
+2026-12-02,오픈AI 공식,openai-cookbook,업데이트,최근 변경 2026-11-25 -> 2026-12-01
+2026-12-02,오픈AI 공식,openai-python,업데이트,최근 변경 2026-11-30 -> 2026-12-02
+2026-12-02,오픈AI 공식,openai-agents-python,업데이트,최근 변경 2026-11-30 -> 2026-12-02
+2026-12-02,오픈AI 공식,codex-security,업데이트,최근 변경 2026-11-30 -> 2026-12-01
+2026-12-02,오픈AI 공식,openai-node,업데이트,최근 변경 2026-11-30 -> 2026-12-02
+2026-12-02,오픈AI 공식,tart,업데이트,최근 변경 2026-11-17 -> 2026-12-01
+2026-12-02,오픈AI 공식,openai-agents-js,업데이트,최근 변경 2026-11-30 -> 2026-12-02
+2026-12-02,오픈AI 공식,openai-go,업데이트,최근 변경 2026-11-26 -> 2026-12-02
+2026-12-02,오픈AI 공식,openai-dotnet,업데이트,최근 변경 2026-11-28 -> 2026-12-01
+2026-12-02,오픈AI 공식,openai-openapi,업데이트,최근 변경 2026-11-27 -> 2026-12-02
+2026-12-02,오픈AI 공식,openai-java,신규,후보로 등록
+2026-12-02,오픈AI 공식,generating-reviews-discovering-sentiment,신규,후보로 등록
+2026-12-02,오픈AI 공식,php2shell-checker,신규,후보로 등록
+2026-12-02,오픈AI 공식,grade-school-math,신규,후보로 등록
+2026-12-02,오픈AI 공식,SWELancer-Benchmark,신규,후보로 등록
+2026-12-02,오픈AI 공식,lm-human-preferences,신규,후보로 등록
+2026-12-02,오픈AI 공식,frontier-evals,신규,후보로 등록
+2026-12-02,오픈AI 공식,codex-action,신규,후보로 등록
+2026-12-02,오픈AI 공식,following-instructions-human-feedback,신규,후보로 등록
+2026-12-02,오픈AI 공식,mcp-extensions,신규,후보로 등록
+2026-12-02,오픈AI 공식,procgen,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-cli,신규,후보로 등록
+2026-12-02,오픈AI 공식,codex-universal,신규,후보로 등록
+2026-12-02,오픈AI 공식,universe-starter-agent,신규,후보로 등록
+2026-12-02,오픈AI 공식,apps-sdk-ui,신규,후보로 등록
+2026-12-02,오픈AI 공식,automated-interpretability,신규,후보로 등록
+2026-12-02,오픈AI 공식,InfoGAN,신규,후보로 등록
+2026-12-02,오픈AI 공식,blocksparse,신규,후보로 등록
+2026-12-02,오픈AI 공식,summarize-from-feedback,신규,후보로 등록
+2026-12-02,오픈AI 공식,supervised-reptile,신규,후보로 등록
+2026-12-02,오픈AI 공식,dalle-2-preview,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-realtime-api-beta,신규,후보로 등록
+2026-12-02,오픈AI 공식,random-network-distillation,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-chatkit-starter-app,신규,후보로 등록
+2026-12-02,오픈AI 공식,realtime-voice-component,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-responses-starter-app,신규,후보로 등록
+2026-12-02,오픈AI 공식,kubernetes-ec2-autoscaler,신규,후보로 등록
+2026-12-02,오픈AI 공식,build-hours,신규,후보로 등록
+2026-12-02,오픈AI 공식,model_spec,신규,후보로 등록
+2026-12-02,오픈AI 공식,multiagent-competition,신규,후보로 등록
+2026-12-02,오픈AI 공식,large-scale-curiosity,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-testing-agent-demo,신규,후보로 등록
+2026-12-02,오픈AI 공식,imitation,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-structured-outputs-samples,신규,후보로 등록
+2026-12-02,오픈AI 공식,openai-chatkit-advanced-samples,신규,후보로 등록
+2026-12-02,오픈AI 공식,tunnel-client,신규,후보로 등록
+2026-12-02,오픈AI 공식,deeptype,신규,후보로 등록
+2026-12-02,오픈AI 공식,orchard,신규,후보로 등록
+2026-12-02,오픈AI 공식,mlsh,신규,후보로 등록
+2026-12-02,오픈AI 공식,sparse_autoencoder,신규,후보로 등록
